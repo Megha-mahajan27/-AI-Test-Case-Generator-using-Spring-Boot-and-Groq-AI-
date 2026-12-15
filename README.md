@@ -1,68 +1,67 @@
-# AI-Test-Case-Generator-using-Spring-Boot-and-Groq-AI
+# 🚀 AI-Test-Case-Generator-using-Spring-Boot-and-Groq-AI
 
-\<h1 align="center">🧠 AI Test Case Generator\</h1>
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-Backend-orange?style=for-the-badge&logo=openjdk" />
+  <img src="https://img.shields.io/badge/Spring_Boot-Framework-6DB33F?style=for-the-badge&logo=springboot" />
+  <img src="https://img.shields.io/badge/Groq-AI-black?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/JUnit-5-25A162?style=for-the-badge&logo=junit5" />
+  <img src="https://img.shields.io/badge/Maven-Build-C71A36?style=for-the-badge&logo=apachemaven" />
+</p>
 
-\<h3 align="center">Turn Java Code into Intelligent Test Cases with AI 🚀\</h3>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Java-Backend-orange?style=for-the-badge&logo=openjdk](https://img.shields.io/badge/Java-Backend-orange?style=for-the-badge\&logo=openjdk)" />
-&#x20; \<img src="[https://img.shields.io/badge/Spring%20Boot-Framework-6DB33F?style=for-the-badge&logo=springboot](https://img.shields.io/badge/Spring%20Boot-Framework-6DB33F?style=for-the-badge\&logo=springboot)" />
-&#x20; \<img src="[https://img.shields.io/badge/Groq-AI-black?style=for-the-badge](https://img.shields.io/badge/Groq-AI-black?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/JUnit-5-25A162?style=for-the-badge&logo=junit5](https://img.shields.io/badge/JUnit-5-25A162?style=for-the-badge\&logo=junit5)" />
-&#x20; \<img src="[https://img.shields.io/badge/Maven-Build-C71A36?style=for-the-badge&logo=apachemaven](https://img.shields.io/badge/Maven-Build-C71A36?style=for-the-badge\&logo=apachemaven)" />
-\</p>
-
-\<p align="center">
-&#x20; \<b>✨ AI-Powered Testing | Edge Case Detection | JUnit 5 Code Generation ✨\</b>
-\</p>
+<p align="center">
+  <b>💡 Transform Java Code into Intelligent Test Cases with AI!</b>
+</p>
 
 ---
 
 ## 🌟 About the Project
 
-Writing test cases manually can take time. Developers need to think about normal scenarios, boundary conditions, invalid inputs, and unexpected situations before writing reliable tests.
+Writing test cases manually can be time-consuming. Developers need to consider normal scenarios, boundary conditions, invalid inputs, and unexpected situations.
 
-**AI Test Case Generator** is a Spring Boot application integrated with **Groq AI** that helps automate this process.
+**AI Test Case Generator** is an AI-powered backend application built using Spring Boot and Groq AI.
 
-It accepts Java method code and generates useful test scenarios, identifies possible edge cases, and produces JUnit 5 test code.
+It accepts Java method code and generates:
 
-The goal is simple:
+- 🤖 Automated test scenarios
+- 🔍 Edge cases
+- 📐 Boundary test scenarios
+- 🧪 JUnit 5 test code
 
-**Less repetitive test writing. More focus on building reliable software.**
+**The goal:** Reduce repetitive testing work and help developers think about more test scenarios.
+
+---
 
 ## 🚀 Key Features
 
-| Feature                    | Description                                            |
-| -------------------------- | ------------------------------------------------------ |
-| 🤖 AI Test Generation      | Generates test scenarios from Java methods.            |
-| 🧪 JUnit 5 Code Generation | Produces JUnit 5 test code.                            |
-| 🔍 Edge Case Detection     | Identifies unusual and unexpected input conditions.    |
-| 📐 Boundary Testing        | Suggests boundary-value test scenarios.                |
-| 🛡️ Input Validation       | Validates incoming API requests.                       |
-| ⚠️ Exception Handling      | Handles invalid requests and AI service errors.        |
-| 🔗 REST API                | Provides test-generation functionality through an API. |
+| Feature | Description |
+|---|---|
+| 🤖 AI Test Generation | Generates test scenarios from Java methods |
+| 🧪 JUnit 5 Generation | Produces JUnit 5 test code |
+| 🔍 Edge Case Detection | Identifies unusual input conditions |
+| 📐 Boundary Testing | Suggests boundary-value scenarios |
+| 🛡️ Input Validation | Validates incoming API requests |
+| ⚠️ Exception Handling | Handles invalid requests and AI service errors |
+| 🔗 REST API | Exposes test-generation functionality |
+
+---
 
 ## ⚙️ How It Works
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Step%201-Submit%20Java%20Code-blue?style=flat-square](https://img.shields.io/badge/Step%201-Submit%20Java%20Code-blue?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Step%202-AI%20Analysis-purple?style=flat-square](https://img.shields.io/badge/Step%202-AI%20Analysis-purple?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Step%203-Generate%20Tests-green?style=flat-square](https://img.shields.io/badge/Step%203-Generate%20Tests-green?style=flat-square)" />
-\</p>
 
 ```mermaid
 flowchart TD
     A["💻 Java Method Input"] --> B["🌱 Spring Boot REST API"]
     B --> C["🤖 Groq AI Integration"]
     C --> D["🔍 Code Analysis"]
-    D --> E["📐 Boundary & Edge Case Detection"]
+    D --> E["📐 Edge Case Detection"]
     E --> F["🧪 JUnit 5 Test Generation"]
     F --> G["📦 API Response"]
 ```
 
-### Example
+---
 
-**Input Java Method**
+## 💻 Example
+
+### Input Java Method
 
 ```java
 public int add(int a, int b) {
@@ -70,15 +69,15 @@ public int add(int a, int b) {
 }
 ```
 
-**Possible Test Scenarios**
+### Possible Test Scenarios
 
 - Addition of two positive numbers.
 - Addition of two negative numbers.
 - Addition with zero.
 - Addition of positive and negative numbers.
-- Integer boundary conditions and overflow considerations.
+- Boundary and overflow considerations.
 
-**Illustrative JUnit 5 Test**
+### Illustrative JUnit 5 Test
 
 ```java
 import org.junit.jupiter.api.Test;
@@ -103,56 +102,56 @@ class CalculatorTest {
 }
 ```
 
-*The example illustrates the kind of test code the application can generate. Actual output depends on the Java method submitted.*
+*This is an illustrative example of the kind of test code the application can generate.*
+
+---
 
 ## 📸 Project Screenshots
 
-See the application in action through these screenshots.
-
 ### 1. Successful API Response
 
-\<p align="center">   \<img src="docs/screenshots/postman-response.png" width="90%" alt="Successful Postman API response" /> \</p>
+![Successful API Response](docs/screenshots/postman-response.png)
 
 ### 2. AI-Generated JUnit 5 Test Cases
 
-\<p align="center">
-&#x20; \<img src="docs/screenshots/generated-test-cases.png" width="90%" alt="Generated JUnit 5 test cases" />
-\</p>
+![Generated JUnit Test Cases](docs/screenshots/generated-test-cases.png)
 
 ### 3. Input Validation and Error Handling
 
-\<p align="center">
-&#x20; \<img src="docs/screenshots/error-response.png" width="90%" alt="API validation error response" />
-\</p>
+![Error Response](docs/screenshots/error-response.png)
 
-> 📌 Add your actual screenshots using the filenames shown above. Create the folder `docs/screenshots` in the repository root.
+> Add your actual Postman screenshots in the `docs/screenshots` folder using the filenames above.
+
+---
 
 ## 🛠️ Technology Stack
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,spring,maven,git,github,postman](https://skillicons.dev/icons?i=java,spring,maven,git,github,postman)" alt="Technology stack icons" />
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,maven,git,github,postman" />
+</p>
 
-| Technology   | Purpose                    |
-| ------------ | -------------------------- |
-| Java         | Backend programming        |
-| Spring Boot  | REST API development       |
-| Groq AI      | AI-powered test generation |
-| JUnit 5      | Unit testing               |
-| Maven        | Dependency management      |
-| Postman      | API testing                |
-| Git & GitHub | Version control            |
+| Technology | Purpose |
+|---|---|
+| Java | Backend programming |
+| Spring Boot | REST API development |
+| Groq AI | AI-powered test generation |
+| JUnit 5 | Unit testing |
+| Maven | Dependency management |
+| Postman | API testing |
+| Git & GitHub | Version control |
+
+---
 
 ## 📥 Getting Started
 
 ### Prerequisites
 
-- Java JDK compatible with the project.
-- IntelliJ IDEA or another Java IDE.
-- Maven.
-- Git.
-- Postman.
-- Groq API key.
+- Java JDK compatible with the project
+- IntelliJ IDEA or another Java IDE
+- Maven
+- Git
+- Postman
+- Groq API key
 
 ### 1. Clone the Repository
 
@@ -162,15 +161,15 @@ git clone https://github.com/Megha-mahajan27/-AI-Test-Case-Generator-using-Sprin
 
 ### 2. Open the Project
 
-Open the cloned folder in IntelliJ IDEA and allow Maven to download the dependencies.
+Open the cloned project in IntelliJ IDEA and allow Maven to download the dependencies.
 
-### 3. Configure the Groq API Key
+### 3. Configure Groq API
 
 1. Visit [Groq Console](https://console.groq.com/).
-2. Create an account and generate an API key.
-3. Configure the key using the environment variable referenced in your application's configuration.
+2. Generate your API key.
+3. Configure it using the environment variable referenced in your application configuration.
 
-**Important:** Never commit your actual API key or other secrets to GitHub.
+**Security:** Never upload your actual API key to GitHub.
 
 ### 4. Build the Application
 
@@ -182,9 +181,11 @@ mvn clean install
 
 Run the main Spring Boot application class from your IDE.
 
-### 6. Test the API
+### 6. Test with Postman
 
-Open Postman and send a request to the test-generation endpoint using the request method, URL, and JSON structure defined in the project.
+Send a request to the test-generation endpoint using the request method, URL, and JSON structure defined in the project.
+
+---
 
 ## 🧪 Testing and Validation
 
@@ -197,17 +198,22 @@ The project includes testing and validation for:
 - Exception handling for Groq API failures.
 - End-to-end API testing.
 
+---
+
 ## 💡 Why This Project?
 
-This project demonstrates how AI can be integrated into a Java backend application to solve a practical software-development problem.
+This project demonstrates the integration of Artificial Intelligence with Java backend development.
 
 It brings together:
 
-- Java backend development.
-- Spring Boot REST APIs.
-- External AI service integration.
-- Request validation and exception handling.
-- Automated testing concepts.
+- Java programming
+- Spring Boot REST APIs
+- External AI integration
+- Request validation
+- Exception handling
+- Automated testing concepts
+
+---
 
 ## 🔮 Future Enhancements
 
@@ -217,20 +223,20 @@ It brings together:
 - GitHub repository integration.
 - CI/CD pipeline integration.
 
-## 👩‍💻 Developer
+---
 
-\<h3 align="center">Megha Mahajan\</h3>
+## ----By-----
 
-\<p align="center">   Java Backend Developer   \<br />   Interested in Java, Spring Boot, Backend Development and AI-powered applications. \</p>
+### Megha Mahajan
 
-\<p align="center">   \<a href="[https://github.com/Megha-mahajan27](https://github.com/Megha-mahajan27)">     \<img src="[https://img.shields.io/badge/GitHub-Megha--mahajan27-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Megha--mahajan27-181717?style=for-the-badge\&logo=github)" />   \</a> \</p>
+Interested in Java, Spring Boot, backend development, and AI-powered applications.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Megha--mahajan27-181717?style=for-the-badge&logo=github)](https://github.com/Megha-mahajan27)
 
 ---
 
-\<h2 align="center">💜 Thanks for Visiting!\</h2>
+## 💜 Thanks for Visiting!
 
-\<p align="center">   If you find this project interesting, consider giving it a ⭐ on GitHub. \</p>
+If you find this project interesting, consider giving it a ⭐ on GitHub.
 
-\<h3 align="center">🚀 From Java Code to Intelligent Testing!\</h3>
-
-
+**🚀 From Java Code to Intelligent Testing!**
